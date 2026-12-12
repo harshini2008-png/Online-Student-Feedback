@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Student Feedback</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Online Student Feedback</h1>
+    <p>Share your feedback and help us improve learning</p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Student Feedback Form</h2>
+      <form id="feedbackForm">
+        <label for="studentName">Student Name</label>
+        <input type="text" id="studentName" placeholder="Enter your name" required>
+
+        <label for="department">Department</label>
+        <select id="department" required>
+          <option value="">Select Department</option>
+          <option>AI & DS</option>
+          <option>Computer Science</option>
+          <option>Information Technology</option>
+          <option>Electronics</option>
+          <option>Other</option>
+        </select>
+
+        <label for="subject">Subject / Course</label>
+        <input type="text" id="subject" placeholder="Enter subject name" required>
+
+        <label>Rate the teaching</label>
+        <div class="rating">
+          <label><input type="radio" name="rating" value="5" required> 5 - Excellent</label>
+          <label><input type="radio" name="rating" value="4"> 4 - Very Good</label>
+          <label><input type="radio" name="rating" value="3"> 3 - Good</label>
+          <label><input type="radio" name="rating" value="2"> 2 - Average</label>
+          <label><input type="radio" name="rating" value="1"> 1 - Needs Improvement</label>
+        </div>
+
+        <label for="comments">Your Comments</label>
+        <textarea id="comments" rows="4" placeholder="Write your feedback..." required></textarea>
+
+        <button type="submit">Submit Feedback</button>
+        <p id="message" role="status"></p>
+      </form>
+    </section>
+
+    <section class="card">
+      <div class="list-heading">
+        <h2>Submitted Feedback</h2>
+        <button type="button" class="clear-btn" id="clearBtn">Clear All</button>
+      </div>
+      <p class="hint">Feedback submitted on this browser will appear below.</p>
+      <div id="feedbackList"><p class="empty">No feedback submitted yet.</p></div>
+    </section>
+  </main>
+
+  <footer>Online Student Feedback System | Mini Project</footer>
+  <script src="script.js"></script>
+</body>
+</html>
